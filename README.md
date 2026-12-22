@@ -40,10 +40,10 @@ The MNIST dataset contains 70,000 grayscale images of handwritten digits:
 - `MNIST_Digit_Recognition.ipynb` – Jupyter/Google Colab notebook.
 - `mnist_digit_recognition.py` – Python source code.
 - `mnist_digit_model.keras` – Trained neural network model.
-- `Screenshots/` – Project screenshots.
-- `Project_Report.docx` – Project report.
-- `Project_Report.pdf` – PDF version of the report.
-- `Project_Presentation.pptx` – Project presentation.
+- `01_Dataset.png` to `10_Final_Prediction.png` – Project screenshots.
+- `MNIST_Digit_Recognition_Project_Report_with_Code.docx` – Detailed project report.
+- PDF version of the project report.
+- `MNIST_Digit_Recognition_Project_Presentation.pptx` – Project presentation.
 
 ## How to Run
 1. Open the notebook in Google Colab or Jupyter Notebook.
